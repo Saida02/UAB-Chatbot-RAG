@@ -1,11 +1,10 @@
 # UAB Chatbot
 
-A retrieval-augmented generation (RAG) chatbot that answers questions about the University of Alabama at Birmingham (UAB). It was built as a machine learning course team project and is a proof of concept, not an official UAB service.
+A retrieval-augmented generation (RAG) chatbot that answers questions about the University of Alabama at Birmingham (UAB). It was built for a machine learning course and is a proof of concept, not an official UAB service.
 
 ## Team
 
-- Saida Alipanahova ([Saida02](https://github.com/Saida02))
-- Omer ([OSquiddy](https://github.com/OSquiddy)), who hosted the original repository
+This was a team project.
 
 ## How it works
 
