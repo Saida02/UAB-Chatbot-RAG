@@ -1,0 +1,124 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding:0;
+    background-color: #f4f4f4;
+    height: 100%; /* Ensure the body takes the full height */
+    width : 100%;
+    overflow-x : hidden;
+}
+
+.main-content {
+    display: flex;
+     justify-content: center; 
+    /* justify-content: flex-end; */
+    align-items: center;
+    height: 100vh;
+  
+    background: #fff;
+    width: 100vw; /* Ensure full width */
+    overflow : hidden;
+}
+
+.chat-container {
+    position : absolute;
+    width: 90%; /* Full width of the screen */
+    height: 100%; /* Full height of the screen */
+
+     max-width: 100vw; /*Set a max width for the chat box  */
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-box {
+    flex: 1;
+  
+    padding: 15px;
+    position: relative;
+    overflow-y: auto;
+  
+}
+
+/* Faded background using pseudo-element */
+.chat-box::before {
+    content: '';
+    position: absolute; 
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+     background: url('uab-logo3.png') no-repeat center;
+    /* background: url('uab-logo3.png') center; */
+    background-attachment: fixed;  
+    background-size: contain;
+   
+    opacity: 0.088; 
+    animation-name: slowlyappear;
+    animation-duration: 5s;
+  
+     /* background-position: -80px center; */
+    z-index: 1; /* Places behind messages */
+}
+
+.chat-box .message {
+    position: relative; /* Stays above pseudo-element */
+    z-index: 2; /* Renders above the background */
+    margin-bottom: 10px;
+    opacity : 0.8;
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 70%;
+}
+
+/* User and bot messages */
+.message.user {
+    align-self: flex-start;
+    background: #0984e3;
+    color: #fff;
+ 
+}
+
+.message.bot {
+    align-self: flex-end;
+    background: #b2bec3;
+    color: #fff;
+    margin-left : auto;
+    /* text-align: right; */
+  
+}
+
+.input-area {
+    display: flex;
+    padding: 10px;
+    background: #f5f5f5;
+    border-top: 1px solid #ddd;
+    position: relative;
+    z-index: 2;
+}
+
+.text-bar {
+    flex: 1;
+    border-radius: 20px;
+    padding: 10px;
+    font-size: 16px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.trail button {
+    flex-shrink: 0;
+    margin-left: 10px;
+}
+
+/* Fade effect for background */
+@keyframes slowlyappear {
+    from {
+        opacity: 1;
+    }
+    to {
+        opacity: 0.088;
+    }
+}
