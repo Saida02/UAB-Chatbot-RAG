@@ -1,0 +1,14 @@
+streamlit
+streamlit-chat
+python-dotenv
+requests
+langchain<1.0
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-ollama
+langchain-chroma
+pypdf
+PyPDF2
+jq
+nanoid
